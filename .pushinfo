@@ -1,0 +1,8 @@
+{
+  "name": "RapidContent-Fastify",
+  "original_name": "getcontent",
+  "type": "content-delivery",
+  "stack": "Fastify 4.x, @fastify/static",
+  "year": "2022",
+  "description": "Сверхбыстрый раздатчик контента на Fastify с минимальной задержкой"
+}
